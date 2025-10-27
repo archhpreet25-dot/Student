@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="home.html">
+     <link rel="stylesheet" href="profile.html">
+     <link rel="stylesheet" href="courses.html">
+     <link rel="stylesheet" href="Feedback.html">
+     <link rel="stylesheet" href="Grade.html">
+     <link rel="stylesheet" href="contact.html">
+</head>
+<body>
+     <header>
+        <h1>Feedback</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="profile.html">My Profile</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="Feedback.html">Feedback</a></li>
+            <li><a href="Grade.html">Grades Table</a></li>
+             <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+    <h1>Feedback Form</h1>
+    <p><b>📝 I Value Your Feedback – Help Me Improve My Portal!"</b></p>
+    <p>Share Your Thoughts & Suggestions About My Portal"</p>
+
+    <!-- Feedback Form -->
+    <form action="#" method="post">
+
+        <!-- Name -->
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Your Name" required><br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Your Email" required><br><br>
+
+          <!-- Type of Portal -->
+        <tr>
+                <td><label for="section">For which part of the portal?</label></td>
+                <td>
+                    <select id="section" name="section">
+                        <option value="">--Select--</option>
+                        <option value="home">Home Page</option>
+                        <option value="courses">Courses Page</option>
+                        <option value="profile">Profile Page</option>
+                        <option value="overall">Overall Portal</option>
+                    </select>
+                </td>
+            </tr><br><br>
+
+
+        <!-- Feedback Type -->
+        <label>Feedback Type:</label><br>
+        <input type="radio" id="positive" name="feedback_type" value="positive">
+        <label for="positive">Positive</label><br>
+        <input type="radio" id="neutral" name="feedback_type" value="neutral">
+        <label for="neutral">Neutral</label><br>
+        <input type="radio" id="negative" name="feedback_type" value="negative">
+        <label for="negative">Negative</label><br><br>
+
+        <!-- Rating -->
+        <label for="rating">Rate the Course:</label><br>
+        <select id="rating" name="rating">
+            <option value="">--Select Rating--</option>
+            <option value="Poor">Poor</option>
+            <option value="fair">Fair</option>
+            <option value="Good">Good</option>
+            <option value="Very Good">Very Good</option>
+            <option value="Excellent">Excellent</option>
+        </select><br><br>
+
+        <!-- Feedback Message -->
+        <textarea id="message" name="message" rows="5" cols="40" placeholder="Write your feedback here..."></textarea><br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit Feedback</button>
+
+    </form>
+       <hr>
+
+     <footer>
+        <p>&copy; 2025 My Student Portal | Designed by Archhpreet Kaur</p>
+        <p><b>“Believe in yourself — every small step leads to big success!”</b> 🚀</p>
+    </footer>
+
+    
+</body>
+</html>
